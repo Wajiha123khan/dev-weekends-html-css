@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wajiha Khan — Dev Weekends HTML & CSS Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO: FLEXBOX + ABSOLUTE POSITIONING  -->
+  <section class="hero">
+    <span class="badge">Dev Weekends 2026</span>  <!-- absolute positioned -->
+
+    <h1>Hi, I'm Wajiha </h1>
+    <p>AI/ML Engineer intern from Karachi. This page was built as part 
+of the Dev Weekends Fellowship HTML & CSS task — covering semantic HTML, 
+flexbox, CSS Grid, box model, and positioning.</p>
+
+    <div class="hero-buttons">
+      <a href="https://github.com/Wajiha123khan" class="btn btn-primary">GitHub Profile</a>
+      <a href="https://linkedin.com/in/wajiha-khan-4aa41b264" class="btn btn-outline">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- ABOUT: FLEXBOX two-column layout -->
+  <section class="about">
+    <div class="about-avatar">WK</div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I'm a BS Software Engineering graduate from SZABIST Karachi with hands-on experience in AI/ML, .NET, and Flutter. Currently exploring LangChain, RAG pipelines, and frontend development as part of my Dev Weekends journey.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS: CSS GRID (responsive, auto-fit)  -->
+  <section class="skills-section">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-subtitle">CSS Grid — auto-fit with minmax() makes this responsive automatically</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>AI / ML</h3>
+        <p>LangChain, HuggingFace, TensorFlow, RAG pipelines</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>Web Dev</h3>
+        <p>HTML, CSS, JavaScript, ASP.NET Core, Blazor</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>Mobile</h3>
+        <p>Flutter, Dart — cross-platform apps</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>Cloud</h3>
+        <p>Azure, CI/CD pipelines, n8n automation</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>Database</h3>
+        <p>MySQL, SQL Server, vector databases</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"></div>
+        <h3>Design</h3>
+        <p>Figma, UI/UX prototyping, Canva</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS: CSS GRID 3 columns -->
+  <section class="projects-section">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-subtitle">3-column CSS Grid layout — wraps to 1 column on mobile</p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-card-header" style="background-color: #e8f5e9;"></div>
+        <div class="project-card-body">
+          <h3>RAG Pipeline</h3>
+          <p>Built a Retrieval-Augmented Generation system using LangChain, HuggingFace embeddings, and OpenAI API.</p>
+          <span class="tag">LangChain</span>
+          <span class="tag">Python</span>
+          <span class="tag">OpenAI</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-header" style="background-color: #e3f2fd;"></div>
+        <div class="project-card-body">
+          <h3>Weather API App</h3>
+          <p>Flask-based app consuming OpenWeatherMap API with clean UI and real-time weather data display.</p>
+          <span class="tag">Flask</span>
+          <span class="tag">Python</span>
+          <span class="tag">REST API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-header" style="background-color: #fff3e0;"></div>
+        <div class="project-card-body">
+          <h3>This Page</h3>
+          <p>Static multi-section layout built with semantic HTML, CSS Flexbox, CSS Grid, and responsive design.</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">Grid</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  POSITIONING DEMO-->
+  <section class="position-section">
+    <h2 class="section-title" style="color:#1a1a2e; text-align:center; margin-bottom:8px;">Positioning Demo</h2>
+    <p class="section-subtitle" style="text-align:center; color:#666; margin-bottom:40px;">Absolute vs Relative — visually explained</p>
+
+    <div class="position-demo-wrap">
+
+      <div>
+        <p class="demo-box-label">Relative Positioning</p>
+        <p style="font-size:13px; color:#666; margin-bottom:10px;">This box is shifted 10px down and 20px right from its normal flow position using <code>position: relative; top: 10px; left: 20px</code></p>
+        <div class="relative-demo"> I am relatively positioned (shifted from my natural spot)</div>
+      </div>
+
+      <div>
+        <p class="demo-box-label">Absolute Positioning</p>
+        <p style="font-size:13px; color:#666; margin-bottom:10px;">The red button is placed at <code>bottom: 12px; right: 16px</code> relative to its parent container (which has <code>position: relative</code>)</p>
+        <div class="absolute-demo-container">
+          <span class="absolute-label">Parent container — position: relative</span>
+          <div class="absolute-child">Absolute child</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  BOX MODEL VISUAL -->
+  <section class="boxmodel-section">
+    <h2 class="section-title">CSS Box Model</h2>
+    <p style="color:#666; font-size:14px; margin-top:8px;">Every HTML element is a rectangular box with 4 layers</p>
+
+    <div class="box-margin">
+      <p class="box-label label-margin">⬛ MARGIN — space outside</p>
+      <div class="box-border-layer">
+        <p class="box-label label-border">⬛ BORDER — visible edge</p>
+        <div class="box-padding-layer">
+          <p class="box-label label-padding">⬛ PADDING — space inside</p>
+          <div class="box-content">Content — text, images, etc.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER: FLEXBOX space-between-->
+  <footer>
+    <span>Built by <strong style="color:#e94560;">Wajiha Khan</strong> — Dev Weekends Fellowship 2026</span>
+    <div style="display:flex; gap:20px; align-items:center;">
+      <a href="https://github.com/Wajiha123khan">GitHub</a>
+      <a href="https://linkedin.com/in/wajiha-khan-4aa41b264">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
